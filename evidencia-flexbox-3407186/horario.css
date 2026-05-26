@@ -1,0 +1,185 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Montserat', sans-serif;
+    background-color: #fff;
+
+}
+
+.container{
+    width: 90%;
+    height: 70%;
+    border: 2px solid #000;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 5px 5px 15px 5px rgba(0,0,0,0.75);
+}
+
+
+.horas{
+    border-right: 1px solid #000;
+    width: 20%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    
+}
+
+.hora{
+    text-align: center;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    border-bottom: #000 1px dashed; 
+    
+}
+
+.hora:nth-child(6){
+    border-bottom: none;
+}
+
+.hora:nth-child(1){
+    border-top: 1px dashed #000;
+}
+
+.dias{
+    width: 80%;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.dia{
+    border-right: 1px solid #000;
+    flex-grow: 1;
+    
+}
+
+.dia:nth-child(5){
+    border-right: none;
+}
+
+.encabezado{
+    border-bottom: 1px dashed #000;
+    text-align: center;
+    padding-top: 24px;
+    padding-bottom: 24px
+}
+
+.Ingles{
+    position: relative;
+    top:10px;
+    width: 90%;
+    height: 250px;
+    margin: 0 auto;
+    border: #000 1px solid;
+    background-color: rgb(227, 113, 255);
+    border-radius: 10px;
+    text-align: right;
+    box-shadow: 5px 5px 15px 0px rgba(238, 0, 255, 0.75);
+}
+
+.ingles-img{
+    display: block;
+    width: 60px;
+    height: 60px;
+    margin-top: 20px;
+    margin-left: 40px;
+    border-radius: 100%;
+    margin-bottom: 2px;
+}
+
+.titulo{
+    margin-top: -50px;
+    margin-right: 40px;
+    margin-bottom: 50px;
+}
+
+.titulo1{
+    margin-top: -40px;
+    margin-right: 20px;
+    margin-bottom: 50px;
+}
+
+.N-instructor{
+    display: block;
+    text-align: left;
+    margin-left: 40px;
+    margin-bottom: 4px;
+}
+
+
+
+.Basededatos{                
+    position: relative;
+    top: 25px;
+    width: 90%;
+    height: 250px;
+    margin: 0 auto;
+    border: #000 1px solid;
+    background-color: rgb(251, 190, 255);
+    border-radius: 10px;
+    text-align: right;
+    box-shadow: 5px 5px 15px 0px rgba(255, 1, 247, 0.75);
+}
+
+.Html-Css{                
+    position: relative;
+    top: 10px;
+    width: 90%;
+    height: 250px;
+    margin: 0 auto;
+    border: #000 1px solid;
+    background-color: rgb(251, 190, 255);
+    border-radius: 10px;
+    text-align: right;
+    box-shadow: 5px 5px 15px 0px rgba(255, 1, 247, 0.75);
+}
+.Python{                
+    position: relative;
+    top: 10px;
+    width: 90%;
+    height: 250px;
+    margin: 0 auto;
+    border: #000 1px solid;
+    background-color: rgb(251, 190, 255);
+    border-radius: 10px;
+    text-align: right;
+    box-shadow: 5px 5px 15px 0px rgba(255, 1, 247, 0.75);
+}
+.Requisitos{                
+    position: relative;
+    top: 10px;
+    width: 90%;
+    height: 250px;
+    margin: 0 auto;
+    border: #000 1px solid;
+    background-color: rgb(251, 190, 255);
+    border-radius: 10px;
+    text-align: right;
+    box-shadow: 5px 5px 15px 0px rgba(255, 1, 247, 0.75);
+}
+.Comunicacion{                
+    position: relative;
+    top: 275px;
+    width: 90%;
+    height: 250px;
+    margin: 0 auto;
+    border: #000 1px solid;
+    background-color: rgb(227, 113, 255);
+    border-radius: 10px;
+    text-align: right;
+    box-shadow: 5px 5px 15px 0px rgba(238, 0, 255, 0.75);
+}
+
